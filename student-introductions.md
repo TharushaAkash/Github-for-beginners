@@ -16,11 +16,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
+### Tharusha Akash Vithanage
+- **GitHub Username:** @TharushaAkash
+- **Location:** Piliyandala
+- **Background:** Undergraduate
+- **Learning Goals:** Be a better developer
 - **Fun Fact:** 
 - **Date Added:** 
 
